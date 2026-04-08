@@ -1,0 +1,19 @@
+# AI IT Support Chatbot - Python Dependencies
+# ============================================
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+Werkzeug==2.3.7
+
+# NLP & Text Processing
+nltk==3.8.1
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Production Server
+gunicorn==21.2.0
+
+# Utilities
+requests==2.31.0
